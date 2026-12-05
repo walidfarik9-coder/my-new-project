@@ -33,6 +33,5 @@ How could your project grow and become something even more? What kind of skills,
 
 ## Acknowledgements
 If you've used the sources of inspiration, make sure you give credit to the creators. Mention your sources of inspiration, too.
-- Inspired by the Building AI course from University of Helsinki and Reaktor.
- ![image of a cat](/<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/0b987fa3-e5ef-4750-bd6e-b7ca273ebccb" />
+(/<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/0b987fa3-e5ef-4750-bd6e-b7ca273ebccb" />
 )
