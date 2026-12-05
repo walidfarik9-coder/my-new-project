@@ -33,4 +33,5 @@ How could your project grow and become something even more? What kind of skills,
 
 ## Acknowledgements
 If you've used the sources of inspiration, make sure you give credit to the creators. Mention your sources of inspiration, too.
-(/<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/0b987fa3-e5ef-4750-bd6e-b7ca273ebccb/)
+![image of a cat](/<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/e2d5fb4a-24d7-47d6-a7e6-b58843d8bbe3" />
+)
